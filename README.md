@@ -9,6 +9,14 @@ Built for freight forwarders and customs brokers who get many "Where is my cargo
 
 ![Make scenario](docs/scenario.jpg)
 
+## Demo video (1:45)
+
+https://github.com/user-attachments/assets/162ee8b0-06f6-49b5-ba64-97b644eed6e4
+
+A cargo email comes in, AI finds the AWB, the shipment is looked up,
+and a reply is drafted for a person to check.
+Automation developed by Teymur Adigozalov. Fake data, AI voice.
+
 ## What it does
 
 1. **Receive customer email** (Webhooks › Custom webhook): gets `from`, `subject` and `body`.

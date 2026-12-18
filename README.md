@@ -11,7 +11,7 @@ Built for freight forwarders and customs brokers who get many "Where is my cargo
 
 ## Demo video (1:45)
 
-https://github.com/user-attachments/assets/162ee8b0-06f6-49b5-ba64-97b644eed6e4
+https://github.com/user-attachments/assets/b24081b9-b0b2-445b-9014-f7f2c578b92c
 
 A cargo email comes in, AI finds the AWB, the shipment is looked up,
 and a reply is drafted for a person to check.
